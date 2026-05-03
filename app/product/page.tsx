@@ -7,7 +7,7 @@ import { FeaturesSection } from "@/components/mindflux/product/features-section"
 import { DifferentiatorsSection } from "@/components/mindflux/product/differentiators-section"
 
 export const metadata = {
-  title: "Product - HireAI | Mindflux Technology",
+  title: "Product - HINT | Mindflux Technology",
   description: "A hiring decision engine that doesn't just filter resumes — it helps you make better decisions. Faster screening, clearer reasoning, continuous learning.",
 }
 

@@ -1,6 +1,8 @@
 "use client"
 
 import { FileText, Layers3, MousePointerClick, RefreshCcw, TrendingUp, MessageSquareText } from "lucide-react"
+import { motion } from 'framer-motion'
+import { blurSlideUp, staggerContainer } from '@/lib/animations'
 
 const features = [
   {
@@ -48,10 +50,17 @@ export function FeaturesSection() {
         </div>
 
         {/* Feature Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <motion.div
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.15 }}
+        >
           {features.map((feature) => (
-            <div
+            <motion.div
               key={feature.title}
+              variants={blurSlideUp}
               className="p-6 bg-background/5 border border-background/10 rounded-xl hover:bg-background/10 transition-colors group"
             >
               <div className="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center mb-5 group-hover:bg-accent/30 transition-colors">
@@ -61,9 +70,9 @@ export function FeaturesSection() {
               <p className="text-background/70 leading-relaxed">
                 {feature.description}
               </p>
-            </div>
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
       </div>
     </section>
   )

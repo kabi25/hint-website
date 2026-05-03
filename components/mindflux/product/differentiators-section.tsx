@@ -29,7 +29,7 @@ export function DifferentiatorsSection() {
             Not an ATS. Not just a screener. A decision partner.
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            HireAI focuses on one thing: helping you make better hiring decisions, faster. Everything else is noise.
+            HINT focuses on one thing: helping you make better hiring decisions, faster. Everything else is noise.
           </p>
         </div>
 

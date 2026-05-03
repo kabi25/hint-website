@@ -6,8 +6,8 @@ import { Mail, Phone, MessageCircle, Calendar, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 export const metadata = {
-  title: "Contact - HireAI | Start Your 14-Day Pilot",
-  description: "Get in touch with HireAI. Start your 14-day pilot or book a concierge call with the founder.",
+  title: "Contact - HINT | Start Your 14-Day Pilot",
+  description: "Get in touch with HINT. Start your 14-day pilot or book a concierge call with the founder.",
 }
 
 export default function ContactPage() {
@@ -93,14 +93,14 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-sm font-medium text-foreground">Email</p>
-                      <p className="text-sm text-muted-foreground">kabilan@hireai.my</p>
+                      <p className="text-sm text-muted-foreground">kabilan@hint.my</p>
                     </div>
                   </div>
                 </div>
                 
                 <div className="mt-6 pt-4 border-t border-border">
                   <p className="text-sm text-muted-foreground">
-                    <span className="font-medium text-foreground">Kabilan</span> — Founder, HireAI
+                    <span className="font-medium text-foreground">Kabilan</span> — Founder, HINT
                   </p>
                 </div>
               </div>

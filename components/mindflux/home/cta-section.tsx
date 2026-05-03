@@ -3,6 +3,8 @@
 import Link from "next/link"
 import { ArrowRight, Phone, Shield, Download } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { motion } from 'framer-motion'
+import { blurSlideUp, staggerContainer } from '@/lib/animations'
 
 export function CTASection() {
   return (
@@ -38,11 +40,20 @@ export function CTASection() {
             </div>
           ))}
         </div>
-        
+
         {/* CTA cards */}
-        <div className="grid md:grid-cols-2 gap-6">
+        <motion.div
+          className="grid md:grid-cols-2 gap-6"
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.15 }}
+        >
           {/* Option A */}
-          <div className="bg-card border border-border rounded-xl p-8 hover:border-accent/50 hover:shadow-lg transition-all">
+          <motion.div
+            variants={blurSlideUp}
+            className="liquid-glass-strong bg-card border border-border rounded-xl p-8 hover:border-accent/50 hover:shadow-lg transition-all"
+          >
             <span className="text-xs font-medium text-accent uppercase tracking-wider">Option A · Recommended</span>
             <h3 className="font-display text-2xl font-semibold leading-[1.2] mt-3 mb-4">
               A 30-minute concierge call this week.
@@ -54,16 +65,25 @@ export function CTASection() {
               <span className="w-2 h-2 rounded-full bg-success" />
               Live by end of call · Founder in the room
             </div>
-            <Button size="lg" className="w-full" asChild>
-              <Link href="/contact">
-                <Phone className="w-4 h-4 mr-2" />
-                Book concierge call
-              </Link>
-            </Button>
-          </div>
-          
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.97 }}
+              transition={{ type: 'spring', stiffness: 400, damping: 20 }}
+            >
+              <Button size="lg" className="w-full" asChild>
+                <Link href="/contact">
+                  <Phone className="w-4 h-4 mr-2" />
+                  Book concierge call
+                </Link>
+              </Button>
+            </motion.div>
+          </motion.div>
+
           {/* Option B */}
-          <div className="bg-card border border-border rounded-xl p-8 hover:border-accent/50 hover:shadow-lg transition-all">
+          <motion.div
+            variants={blurSlideUp}
+            className="liquid-glass-strong bg-card border border-border rounded-xl p-8 hover:border-accent/50 hover:shadow-lg transition-all"
+          >
             <span className="text-xs font-medium text-muted-foreground uppercase tracking-wider">Option B</span>
             <h3 className="font-display text-2xl font-semibold leading-[1.2] mt-3 mb-4">
               A 14-day pilot, on your real inbox.
@@ -75,19 +95,25 @@ export function CTASection() {
               <span className="w-2 h-2 rounded-full bg-success" />
               14 days · No card · Reversible
             </div>
-            <Button variant="outline" size="lg" className="w-full" asChild>
-              <Link href="/contact">
-                Start free pilot
-                <ArrowRight className="w-4 h-4 ml-2" />
-              </Link>
-            </Button>
-          </div>
-        </div>
-        
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.97 }}
+              transition={{ type: 'spring', stiffness: 400, damping: 20 }}
+            >
+              <Button variant="outline" size="lg" className="w-full" asChild>
+                <Link href="/contact">
+                  Start free pilot
+                  <ArrowRight className="w-4 h-4 ml-2" />
+                </Link>
+              </Button>
+            </motion.div>
+          </motion.div>
+        </motion.div>
+
         {/* Contact info */}
         <div className="text-center mt-12">
           <p className="text-muted-foreground">
-            <span className="font-medium text-foreground">Kabilan — Founder, HireAI</span>
+            <span className="font-medium text-foreground">Kabilan — Founder, HINT</span>
             <br />
             WhatsApp / Call: +60 11-3304 6715 · Reply to this email or message me — that&apos;s the procurement process.
           </p>

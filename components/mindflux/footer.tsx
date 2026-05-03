@@ -28,7 +28,7 @@ export function Footer() {
               <div className="w-8 h-8 bg-background rounded-lg flex items-center justify-center">
                 <span className="text-foreground font-bold text-sm">H</span>
               </div>
-              <span className="font-semibold">HireAI</span>
+              <span className="font-semibold">HINT</span>
             </div>
             <p className="text-sm text-background/60 leading-relaxed mb-4">
               Hiring intelligence for Malaysian SMEs. Forward your inbox, get a shortlist.

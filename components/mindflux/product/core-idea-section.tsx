@@ -93,7 +93,7 @@ export function CoreIdeaSection() {
                 <div>
                   <h3 className="font-semibold text-foreground mb-1">Beyond keywords</h3>
                   <p className="text-muted-foreground">
-                    HireAI reads career trajectories, not just job titles. It understands what an Intel internship actually means for a test engineer role.
+                    HINT reads career trajectories, not just job titles. It understands what an Intel internship actually means for a test engineer role.
                   </p>
                 </div>
               </div>

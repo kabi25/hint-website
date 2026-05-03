@@ -96,7 +96,7 @@ export function HowItWorksSection() {
               
               <div className="p-3 bg-card border border-border rounded-lg">
                 <p className="text-xs text-muted-foreground">
-                  <span className="font-medium text-foreground">AI tip:</span> The more specific your expectations, the more precisely HireAI can match domain vocabulary.
+                  <span className="font-medium text-foreground">AI tip:</span> The more specific your expectations, the more precisely HINT can match domain vocabulary.
                 </p>
               </div>
             </div>
@@ -111,7 +111,7 @@ export function HowItWorksSection() {
               Watch your candidates get analyzed in real-time
             </h3>
             <p className="text-muted-foreground mb-6">
-              Upload resumes in any format — PDF, DOC, even scans. HireAI processes each one in about 60 seconds, showing you progress as it works.
+              Upload resumes in any format — PDF, DOC, even scans. HINT processes each one in about 60 seconds, showing you progress as it works.
             </p>
             
             <div className="space-y-3">
